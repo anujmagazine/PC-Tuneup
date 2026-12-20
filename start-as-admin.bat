@@ -64,7 +64,7 @@ echo Installing dependencies...
 
 echo.
 echo Starting PC TuneUp...
-echo Your browser will open at http://localhost:5555
+echo Your browser will open at http://localhost:5600
 echo Press Ctrl+C to stop.
 echo ============================================================
 echo.

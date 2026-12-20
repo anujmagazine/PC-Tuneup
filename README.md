@@ -162,10 +162,10 @@ Right-click `start-as-admin.bat` and select **"Run as administrator"**.
 The app opens your browser automatically. If it doesn't open within a few seconds, go to:
 
 ```
-http://localhost:5555
+http://localhost:5600
 ```
 
-> **Note:** On some Windows setups, the browser won't auto-open when running in admin mode. If that happens, just type `http://localhost:5555` in your browser manually — the app is still running fine.
+> **Note:** On some Windows setups, the browser won't auto-open when running in admin mode. If that happens, just type `http://localhost:5600` in your browser manually — the app is still running fine.
 
 ### Stopping the App
 
@@ -177,7 +177,7 @@ Press `Ctrl+C` in the terminal window.
 
 1. Download or clone this repo
 2. Double-click **`start.bat`** (or right-click **`start-as-admin.bat`** → Run as administrator)
-3. The browser opens automatically to `http://localhost:5555` — if it doesn't, open it manually
+3. The browser opens automatically to `http://localhost:5600` — if it doesn't, open it manually
 4. Click **"Fix All Automatically"** on the Fix Problems tab
 
 That's it.
@@ -224,7 +224,7 @@ pc-tuneup/
 - **Backend:** Python 3, Flask, psutil, WMI
 - **Frontend:** Vanilla HTML/CSS/JavaScript (no build step, no npm)
 - **Data:** Local JSON file (no database needed)
-- **Hosting:** 100% local (`localhost:5555`), zero cloud dependencies
+- **Hosting:** 100% local (`localhost:5600`), zero cloud dependencies
 
 ---
 
@@ -320,17 +320,17 @@ Then update `requirements.txt` to use the pywin32 version that matches your Pyth
 4. Open a new Command Prompt and run `python --version` to confirm it works
 5. Right-click `start-as-admin.bat` → **Run as administrator**
 
-### Port 5555 is already in use
+### Port 5600 is already in use
 
-Another app is using port 5555. Either close that app, or edit `app.py` and change the `port = 5555` line to another port (e.g., `port = 8080`).
+Another app is using port 5600. Either close that app, or edit `app.py` and change the `port = 5600` line to another port (e.g., `port = 8080`).
 
 ### Browser shows "localhost refused to connect"
 
 The app is not running. You must start it first:
 1. Open Command Prompt in the project folder
 2. Run `python app.py` (or right-click `start-as-admin.bat` → Run as administrator)
-3. Wait for the message `Running on http://127.0.0.1:5555`
-4. Then open `http://localhost:5555` in your browser
+3. Wait for the message `Running on http://127.0.0.1:5600`
+4. Then open `http://localhost:5600` in your browser
 
 ### Fan noise section shows "No app is using CPU" but fan is still spinning
 

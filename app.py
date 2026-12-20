@@ -2098,7 +2098,9 @@ def get_snapshots():
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    port = 5555
+    # 5600 stays clear of the Android emulator, which takes ports 5554-5585.
+    # A PORT setting (the Localhost Dashboard passes one) wins over the default.
+    port = int(os.environ.get("PORT") or 5600)
     print("=" * 60)
     print("  PC TuneUp - Local System Optimizer")
     print(f"  Running at: http://localhost:{port}")

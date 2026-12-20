@@ -13,6 +13,6 @@ You should see this in the terminal:
 
 PC TuneUp - Local System Optimizer
 
-Running at: http://localhost:5555
+Running at: http://localhost:5600
 
 Keep that terminal window open — closing it stops the app.
